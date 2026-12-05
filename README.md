@@ -59,7 +59,7 @@ the CARE/UN compound in Nyala. Story count stays 30; layout unchanged.
 ```sh
 # Render the page (headless Chromium) and encode the entry JPEG:
 chromium --headless --screenshot=page.png --window-size=1024,1024 render.html
-ffmpeg -i page.png -q:v 3 entry.png
+ffmpeg -i page.png -f image2 -q:v 3 entry.jpg && cp entry.jpg entry.png
 
 # Verify + copy to the output directory (Node 22, standard library only):
 MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
