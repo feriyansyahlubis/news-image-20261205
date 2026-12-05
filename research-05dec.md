@@ -39,8 +39,11 @@ Sources are the outlets that carried each story.
 ## BRIEFS (24)
 7. **US jobs miss (5 Dec)** — US nonfarm payrolls FELL 6,000 in November (forecast
    +90,000); unemployment 4.0%. Fed still seen hiking 25bp on 8–9 Dec. Source: Reuters/DJ.
-8. **Bitcoin under $50,000 (5 Dec)** — BTC broke below $50k, lowest since Feb 2024, on
-   fears AI advances could threaten crypto encryption. Source: Reuters.
+8. **Bitcoin under $50,000 (5 Dec)** — BTC broke below $50k on Friday 4 Dec, its lowest
+   since Aug 2024 (NOT Feb 2024 — corrected by reviser 5 Dec from Reuters/Kitco/NY
+   Post/Fox Business), on fears AI advances could threaten crypto encryption. The
+   NSA warned 2 Dec that AI findings affect some cryptography; 8 tech giants urged a
+   fast move to post-quantum encryption. Source: Reuters/Kitco.
 9. **Wall Street slides (5 Dec)** — Dow −0.77%, S&P 500 −1.47%, Nasdaq −2.37% on Friday;
    Nvidia −7.8% after delaying its quarterly filing; Oracle −9.4%. Source: Reuters/DJ.
 10. **Gold jumps (5 Dec)** — Gold +~2–2.9% to ~$3,765/oz on safe-haven demand after the
@@ -60,11 +63,16 @@ Sources are the outlets that carried each story.
 16. **Gaza peacekeepers within 60 days (5 Dec)** — A 500-strong multinational
     stabilisation force will deploy to an Israeli-controlled area of Gaza within two months.
     A newborn died of cold in a Gaza tent. Sources: Reuters, Al Jazeera.
-17. **Sudan: UN compound attacked (week of 5 Dec)** — A UN humanitarian compound was
-    attacked in Sudan after civilian deaths. Source: Reuters weekly briefing.
-18. **Myanmar strikes kill 70+ (week of 5 Dec)** — Army airstrikes on a school and a
-    wedding venue killed more than 70 people over three days. Source: opposition groups
-    via Reuters briefing.
+17. **Sudan: UN compound hit by drone (3 Dec, condemned 4–5 Dec)** — At ~2am on 3 Dec a
+    drone struck the CARE/UN humanitarian compound in Nyala, South Darfur, while CARE
+    and UN staff slept inside; no one was physically hurt. UN chief Guterres condemned
+    it; 8 civilians were killed in separate drone strikes in Nyala the same day.
+    Sources: CARE, Reuters/Al Jazeera, UN News.
+18. **Fujian tunnel fire kills 26 (5 Dec)** — A semi-trailer truck caught fire inside a
+    highway tunnel on the Shenyang–Haikou Expressway in Fujian, China, late Friday
+    night; 26 people died, state media CCTV reported on Saturday. Source: Reuters/CCTV.
+    (REPLACED the Myanmar strikes brief: those strikes happened 26–28 Nov with the UN
+    appeal on 1 Dec — too stale for a page headed "all dated 5 December unless noted".)
 19. **23 migrants die off Tunisia (4 Dec)** — At least 23 sub-Saharan African migrants
     died when their boat sank off the Tunisian coast on Friday. Source: Reuters.
 20. **Madagascar warrant for ex-president (4 Dec)** — Anti-Corruption Court issued an
@@ -102,6 +110,18 @@ Sources are the outlets that carried each story.
 - Stories: 30 (1 lead + 5 photo stories + 24 briefs).
 - Continents: North America (US, Canada), South America (Latin America/UN), Europe
   (Ukraine, Russia, France, Germany, EU, Poland), Africa (Gambia, Tunisia, Madagascar,
-  Sudan), Asia (China, N. Korea, India, Pakistan, Myanmar, Saudi Arabia, Yemen, Israel,
+  Sudan), Asia (China, N. Korea, India, Pakistan, Saudi Arabia, Yemen, Israel,
   Syria, Gaza), Oceania (Australia). = 6 continents.
 - Regions/countries named: 25+.
+
+## Reviser notes (5 Dec 2026 ~12:15 WIB)
+- #8 corrected: Bitcoin's low is since Aug 2024 (Reuters/Kitco/NY Post/Fox Business
+  all agree); "Feb 2024" in the first draft was wrong.
+- #17 sharpened: the Sudan item now names the 3 Dec drone strike on the CARE/UN
+  compound in Nyala (CARE, Al Jazeera, UN News) instead of the vague weekly-briefing
+  wording.
+- #18 replaced: Myanmar strikes (26–28 Nov, UN appeal 1 Dec) were too stale for a
+  page headed "all dated 5 December unless noted"; replaced by the Fujian tunnel
+  fire (26 killed, reported 5 Dec, Reuters/CCTV).
+- Lead wording fixed in render.html: "routine patrol" → "on a mission near the
+  waterway" (WSJ/Reuters); Buffett "$1.2tn giant" → "trillion-dollar giant".

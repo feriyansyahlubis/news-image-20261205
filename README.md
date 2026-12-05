@@ -18,9 +18,10 @@ continents and 25+ countries**, on a single newspaper front page.
   since 1961 · hostages taken at Barrick's Reko Diq mine in Pakistan · Sydney
   hits 40.3 °C in a record-breaking heatwave.
 - **The world in brief (24 stories):** US jobs miss (−6,000), Bitcoin below
-  $50,000, Wall Street slides, gold jumps, oil falls, Warren Buffett dies at 96,
+  $50,000 (lowest since Aug 2024), Wall Street slides, gold jumps, oil falls, Warren Buffett dies at 96,
   Kim Jong Un's first state visit to China, Kyiv hit for a fourth day, Israel
-  strikes in Syria, a Gaza stabilisation force within 60 days, Sudan, Myanmar,
+  strikes in Syria, a Gaza stabilisation force within 60 days, Sudan, Fujian
+  tunnel fire kills 26,
   23 migrants die off Tunisia, Madagascar's arrest warrant, Latin America seeks
   the UN top job, Trump on Putin and the G20, France backs Tesla tech, Nvidia's
   chief faces Congress, Canada to raise rates, India, Gold Fields' $25.6bn bid,
@@ -31,6 +32,17 @@ Every story was verified against reporting dated 5 December 2026 (see
 [`research-05dec.md`](research-05dec.md) for each story and its source). Photos
 are AI-generated illustrations of real reported events. Typography is large and
 spacious so the page stays readable when scaled down.
+
+## Revision (reviser, 5 Dec 2026 ~12:15 WIB)
+
+Re-verified the most sensitive claims against live reporting and fixed what was
+wrong: Bitcoin's low is since **Aug 2024**, not Feb 2024; the lead no longer says
+"routine patrol" (sources: the jet was "on a mission near the waterway");
+Buffett "trillion-dollar giant" (the $1.2tn figure was unverified). Two weak
+briefs were replaced with sharper, dated ones: the Myanmar strikes (26–28 Nov,
+too stale for a 5 Dec page) became the **Fujian tunnel fire** (26 killed,
+reported 5 Dec), and the vague Sudan brief now names the 3 Dec drone strike on
+the CARE/UN compound in Nyala. Story count stays 30; layout unchanged.
 
 ## Files
 
